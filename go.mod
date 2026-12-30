@@ -1,11 +1,11 @@
 module podinfo
 
-go 1.17
+go 1.22
 
 require github.com/gofiber/fiber/v2 v2.52.5
 
 require (
-	github.com/andybalholm/brotli v1.0.5 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/armon/go-metrics v0.3.9 // indirect
 	github.com/armon/go-radix v1.0.0 // indirect
 	github.com/cenkalti/backoff/v3 v3.0.0 // indirect
